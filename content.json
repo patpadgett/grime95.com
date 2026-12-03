@@ -2586,6 +2586,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "nick-sorensen",
+      "first": "Nick",
+      "last": "Sorensen",
+      "name": "Nick Sorensen",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0075",
+          "date": "1995-12-02",
+          "time": "12:20 PM",
+          "charge": "Indecent exposure (Legion parking lot); shirt lost in a bet",
+          "location": "American Legion Hall",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250613_132218855.jpg",
+          "tags": [
+            "american legion",
+            "gambling",
+            "shirt"
+          ],
+          "story": [
+            "Ricky \"Vegas\" Lankford's casino had run from the Legion men's room, coat room, then by phone from the cell since Friday night. Folks bet money, coats, a prosthetic leg, Scotch pine, cigar, and the Legion ham. At noon Saturday Nick Sorensen bet his shirt.",
+            "Lost the damn thing.",
+            "Nick's twenty-nine, bearded, tattoos on both arms. Says the misspelled word on his chest is his mother's name. Means well by her, anyhow. At 12:15 he came out the side door, shirtless in thirty-three degrees, calmly headed for his truck. Cold as a well-digger's ass and walking like it was June.",
+            "Hargrove was there about the parade.",
+            "\"Nick. Where's your shirt?\"",
+            "\"Harlan's got it.\"",
+            "\"Harlan's in JAIL.\"",
+            "\"Then it's in the pot.\"",
+            "\"You bet your SHIRT?\"",
+            "\"Had a good hand.\"",
+            "Pair of fours. That's what he had. Already bet his coat and figured \"you don't back down once you're in.\" God love these Legion boys. They'll stand loyal to a bad decision till their nipples freeze.",
+            "He's neutral in the Polaroid, shoulders rounded, chest hair and misspelled name right there. Booked for exposure. Hell, losing wasn't enough; had to document the weather getting in.",
+            "Angelo Ricci stole every coat in the coat room at 5:30; Nick's was one. Never got the shirt back. It was raffled. Norman Petrie's wife won it. She's never said what she did with it."
+          ]
+        }
+      ]
     }
   ]
 }
