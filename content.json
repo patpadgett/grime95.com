@@ -2693,6 +2693,45 @@
           ]
         }
       ]
+    },
+    {
+      "id": "rafael-duran",
+      "first": "Rafael",
+      "last": "Duran",
+      "name": "Rafael Duran",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0078",
+          "date": "1995-12-02",
+          "time": "12:35 PM",
+          "charge": "Theft (one Nativity costume, shepherd); wearing it to the bar",
+          "location": "The Rusty Nail",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250613_132224505.jpg",
+          "tags": [
+            "nativity",
+            "rusty nail",
+            "costume",
+            "theft"
+          ],
+          "story": [
+            "First Baptist's live Nativity opened at four. Rafael Duran, twenty-four, took a shepherd costume from the church van during unloading at 12:20 and wore it to the Rusty Nail. Apparently the flock could damn well wait.",
+            "Not over his clothes. Instead: tank top, rope belt, dark costume straps like overalls, little hoop earring, cord necklace. He removed the headpiece at the door. “You don't wear a hat in a bar.” Steal the outfit, respect the establishment. That's Rafael's handbook.",
+            "He ordered a Busch and watched the pregame. A cattle-sale man asked, “Rafael, are you a shepherd?”",
+            "“Today.”",
+            "That settled it. By 12:30 the Nail had seen stranger shit already and wasn't done seeing it.",
+            "The youth pastor called. He needed that costume for a kid named Brayden, who had nothing to wear. Fair complaint. Hard to stage a Nativity with a shepherd dressed as somebody's nephew.",
+            "“Rafael,” Stotts said, “give me the costume.”",
+            "“I'm wearing it.”",
+            "“That's why I'm asking.”",
+            "He took it off at the bar. Had shorts underneath. December, y'all. Walked to the cruiser in shorts and tank top, costume over his arm, and handed it to her.",
+            "“Tell Brayden it runs big.”",
+            "God love him, he couldn't return stolen church property without offering fitting advice. Hell of a considerate nuisance.",
+            "Serious in the Polaroid, straps and earring. Brayden was a shepherd at four. It ran big. Rafael went back to the Nail in shorts. He was fine. Said it was warm in there."
+          ]
+        }
+      ]
     }
   ]
 }
