@@ -2732,6 +2732,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "owen-pruitt",
+      "first": "Owen",
+      "last": "Pruitt",
+      "name": "Owen Pruitt",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0079",
+          "date": "1995-12-02",
+          "time": "12:45 PM",
+          "charge": "Obstruction (family); unauthorized use of a county camera",
+          "location": "Sheriff's Office",
+          "officer": "Dwight Pruitt (jailer)",
+          "mugshot": "assets/mugshots/IMG_20250105_020108485.jpg",
+          "tags": [
+            "in-house",
+            "family",
+            "polaroid"
+          ],
+          "story": [
+            "Owen Pruitt, the jailer's boy, came by at 12:30 with a sandwich for his dad. Twenty years old, second semester of a community-college photography certificate, and already qualified to make a face at a camera.",
+            "“You're shooting them against the Coke machine, Dad.”",
+            "“I'm shooting them where there's wall.”",
+            "“There's no fill. Everybody looks dead.”",
+            "“Hell, some of 'em would appreciate the rest.”",
+            "Owen took over. For twenty minutes the Ponder County jail had art direction, which was twenty minutes more than it had plumbing anybody trusted. He turned people three-quarters. Had Louella Fenwick look toward the window. Told Rusty Spurlock to “think about the check.” Now there's a damn expression you don't need photography school to understand.",
+            "He used the fluorescent as a key light and the Coke machine as a bounce. Dwight admits it looked better. Boy brought him lunch and made his work look good; a dad can stand a little smart-mouth for that.",
+            "Then Owen tried to reshoot the Sheriff.",
+            "Well, shit. A certificate ain't a warrant.",
+            "Dwight booked him. Not really. Took the camera back and shot Owen in his orange color-block jacket and round glasses. In the Polaroid his eyes roll up and away like a man watching bad exposure happen to his own face.",
+            "It's the only one Dwight didn't label."
+          ]
+        }
+      ]
     }
   ]
 }
