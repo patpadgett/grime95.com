@@ -2624,6 +2624,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "yolanda-brisbane",
+      "first": "Yolanda",
+      "last": "Brisbane",
+      "name": "Yolanda Brisbane",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0076",
+          "date": "1995-12-02",
+          "time": "12:30 PM",
+          "charge": "Theft (one fur collar); fraud (one fur collar)",
+          "location": "Legion Hall craft fair",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250105_020102686.jpg",
+          "tags": [
+            "craft fair",
+            "american legion",
+            "fur",
+            "theft"
+          ],
+          "story": [
+            "Yolanda Brisbane wore a mustard turtleneck and a good coat to the Legion Hall craft fair. Left wearing a better coat. Same coat, understand, only now it had a fur collar she hadn't brought from home. Damned if that ain't efficient shopping.",
+            "The collar was on the Amish ladies' table. Wasn't for sale. Sister Miriam had taken it off her own coat and laid it down to make change. Yolanda held it against her neck in the mirror by the wreath table, decided it suited, and wore it out. Skipped the whole piddlin' business of whose it was.",
+            "\"I thought it was a display,\" she told Deputy Stotts, smiling with every tooth. \"Everything in there is for sale.\"",
+            "\"Not the Amish, Yolanda.\"",
+            "Yolanda knew damn well she wasn't the worst thing to happen in that building today. That's a comfort, but it ain't a receipt.",
+            "The Amish ladies didn't press charges. Didn't have to. They looked at her. Lord, that look could make you put back shit you hadn't even picked up yet.",
+            "We do love Yolanda. She'd like everybody to look nice; she just gets ahead of the arrangements. In the Polaroid she's still smiling and still wearing the collar because Dwight forgot to take the thing off her. Hell, by then it looked like it belonged there.",
+            "Miriam got it back at two. It smells like Giorgio now."
+          ]
+        }
+      ]
     }
   ]
 }
