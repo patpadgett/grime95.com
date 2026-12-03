@@ -2658,6 +2658,41 @@
           ]
         }
       ]
+    },
+    {
+      "id": "melinda-grayson",
+      "first": "Melinda",
+      "last": "Grayson",
+      "name": "Melinda Grayson",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0077",
+          "date": "1995-12-02",
+          "time": "12:30 PM",
+          "charge": "Interference with a chili cook-off (judging); bribery (a judge, with a pie)",
+          "location": "Fairgrounds",
+          "officer": "Sheriff Ponder",
+          "mugshot": "assets/mugshots/IMG_20250613_125858938.jpg",
+          "tags": [
+            "county fair",
+            "chili cook-off",
+            "bribery"
+          ],
+          "story": [
+            "Melinda Grayson won't enter the chili cook-off. \"I don't cook, I manage.\" And buddy, she will manage your ass right into fourth place.",
+            "She entered her husband Carl's chili under his name. At 12:15, forty-five minutes before judging, there she stood in the judges' tent in her magenta jacket, offering the head judge a Preston Whitfield Methodist bake-sale pie. One of the forty-one. Called it a palate cleanser, which is a mighty dressed-up name for pie you brought to influence somebody.",
+            "\"Ma'am, that's a bribe.\"",
+            "\"It's a PIE.\"",
+            "\"It's a pie you're giving to a judge.\"",
+            "\"Everybody's got to eat, Marvin. Don't make it ugly.\"",
+            "The Sheriff had known Melinda since high school. He knew that voice. You could tell her no, but you'd better have ate first, because the discussion might run through supper. Bless her heart, she believed in Carl enough to commit a whole dessert.",
+            "He took the damn pie into evidence. Later he ate it into evidence at his desk. That's why it ain't in the freezer with the turkey. Hard to freeze a thing you've already swallowed.",
+            "Carl's chili came in fourth. Trina Voss's came in second, and Trina poured hers on the judge. Hell of a judging job.",
+            "Melinda has a small, closed smile in the Polaroid, like that pie's still working. It kind of was."
+          ]
+        }
+      ]
     }
   ]
 }
