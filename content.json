@@ -2768,6 +2768,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "april-sizemore",
+      "first": "April",
+      "last": "Sizemore",
+      "name": "April Sizemore",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0080",
+          "date": "1995-12-02",
+          "time": "12:45 PM",
+          "charge": "Passing a bad check; impersonating a Sprouse",
+          "location": "Fairgrounds, pageant tent",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250613_125904727.jpg",
+          "tags": [
+            "pageant",
+            "fraud",
+            "family"
+          ],
+          "story": [
+            "April Sizemore saw a line of little girls waiting on an empty signing table and sat her ass down. That's how we got a third Sprouse without anybody having a baby.",
+            "On Saturday, December 2, 1995, the actual Sprouses were in jail: Kayla, Miss Ponder County 1995, and Brandi, 1994. Their table was in the carnival's pageant tent. April's twenty-four, blonde enough, white T-shirt, no sash. Apparently that passes inspection if the real queens are incarcerated.",
+            "She signed forty autographs as \"Kayla\" in a loopy hand and collected two hundred dollars in donations to the Sprouse scholarship. The scholarship exists. Two hundred dollars in April's checking account does not. She wrote it a check anyway and kept the cash.",
+            "\"It's a wash,\" she told Hargrove.",
+            "Preston Whitfield had said the same about the pies. Hargrove was starting to wonder what the hell everybody was washing besides money.",
+            "\"April, you're not Kayla.\"",
+            "\"I was Kayla for an hour. Ask the kids.\"",
+            "The kids were happy. Give her that much, poor thing. Nobody in that line went home empty-handed, even if the scholarship was fixin' to.",
+            "She's seated, serious, hands in her lap in the Polaroid. Dark roots showing. Kayla said from the cell that her signature \"has a heart over the i,\" and April's didn't, and \"that's on the kids for not checking.\" Damn, those little girls hadn't even learned cursive and already needed a fraud department."
+          ]
+        }
+      ]
     }
   ]
 }
