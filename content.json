@@ -2802,6 +2802,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "russ-oriole",
+      "first": "Russ",
+      "last": "Oriole",
+      "name": "Russ Oriole",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0081",
+          "date": "1995-12-02",
+          "time": "12:50 PM",
+          "charge": "Operating a petting zoo without a permit (Oriole Kritters, fairgrounds); one raccoon (Wesley's)",
+          "location": "Fairgrounds",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250613_132228528.jpg",
+          "tags": [
+            "county fair",
+            "carnival",
+            "raccoons",
+            "wildlife",
+            "livestock-adjacent"
+          ],
+          "story": [
+            "Wesley Grimm's eleven raccoons got loose at the parade at 8 a.m. Nine came back by noon. One went up the water tower; one went into the Sonic float's tater tots and would get hit with scalloped potatoes at six. Meanwhile, at 12:45, one of the nine “back” was caged at the Christmas Carnival under ORIOLE KRITTERS — PET A COON $1.",
+            "Russ Oriole runs a petting zoo. Mostly goats, one pig. Pink business shirt, cap with white stuff on the brim he calls paint. It ain't paint. We don't press him. Man's got enough shit on his head.",
+            "He'd caught the raccoon behind the funnel-cake trailer at 10 and put it with the goats. Russ sees an animal and thinks of a dollar. An optimist, bless his heart, with terrible inventory control.",
+            "The raccoon didn't want petting. The goats didn't want the raccoon. Eleven children learned both things.",
+            "“Russ, that's Wesley Grimm's raccoon.”",
+            "“Wesley let it go.”",
+            "“Wesley didn't LET it—”",
+            "“Loose is let, Deputy.”",
+            "Hell of a legal doctrine. Don't leave your damn truck unlocked around that reasoning.",
+            "Hargrove explained the actual law. Russ listened like he was doing arithmetic. In the Polaroid he's serious, downturned under that cap, against unexplained map-lines on the wall.",
+            "The raccoon went back to Wesley. Wesley counted it. Nine. Still short two. He knows where they are. He's not saying."
+          ]
+        }
+      ]
     }
   ]
 }
