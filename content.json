@@ -2874,6 +2874,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ian-fairbanks",
+      "first": "Ian",
+      "last": "Fairbanks",
+      "name": "Ian Fairbanks",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0083",
+          "date": "1995-12-02",
+          "time": "1:00 PM",
+          "charge": "Unauthorized practice of veterinary medicine (the cow)",
+          "location": "Highway 5",
+          "officer": "Sheriff Ponder",
+          "mugshot": "assets/mugshots/IMG_20250613_125918021.jpg",
+          "tags": [
+            "livestock-adjacent",
+            "the cow",
+            "highway 5"
+          ],
+          "story": [
+            "Ian Fairbanks went out Highway 5 at 12:30 to practice being a veterinarian on the cow. Twenty-two, second year of pre-vet at Mizzou, home for the weekend. He'd heard about her all morning. Reckon a free cow consultation sounded better than explaining his laundry.",
+            "He found her in the road by the sale barn. Big clear glasses, dark shirt, looking professional enough to charge for parking. He checked her eyes, checked her gums, walked around her twice.",
+            "\"She's fine.\"",
+            "God love him, he'd waited his whole life to say that about a cow. Said it out loud to nobody. The cow didn't give a damn, but that's livestock for you.",
+            "Then he led her twenty feet. Nobody else had managed to move her all day. Twenty actual feet! Then she stopped, looked at him, and Ian discovered the next part required someplace to put a cow.",
+            "The Sheriff found them standing there. \"Ian, is that your cow?\"",
+            "\"No sir. I'm assessing it.\"",
+            "\"Assess it out of the road.\"",
+            "\"She doesn't want to.\"",
+            "Well, shit. Two years of college and he'd reached the same agreement with her as everybody else.",
+            "Chin up, neutral in the Polaroid, glare on one lens. A young man learning the book leaves out a hell of a lot of cow. The cow stayed. Ian got booked mostly so his mother would have to come get him. She did. She'd wanted to all day."
+          ]
+        }
+      ]
     }
   ]
 }
