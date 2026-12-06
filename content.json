@@ -2840,6 +2840,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "merle-haskins",
+      "first": "Merle",
+      "last": "Haskins",
+      "name": "Merle Haskins",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0082",
+          "date": "1995-12-02",
+          "time": "1:00 PM",
+          "charge": "Theft of utilities (satellite); interference with a football game",
+          "location": "The Rusty Nail",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250105_020121175.jpg",
+          "tags": [
+            "rusty nail",
+            "football",
+            "satellite"
+          ],
+          "story": [
+            "At 12:58 the Rusty Nail's satellite went out. SEC Championship kickoff was at one. Merle Haskins knew exactly what was wrong: he was on the roof doing it with a wrench.",
+            "Merle figured if he pointed the Nail's dish at his own dish four blocks away, his would \"pick it up.\" Then he could watch at home without buying a drink. Fifty-two years old and still believing there might be a cheaper way. God love him, that's hope with a compass.",
+            "Florida and Arkansas were about to kick. Twenty men came out in the alley and looked up at Merle in his plaid flannel over a coral tee. There's your missing football, boys. Up yonder adjusting shit.",
+            "\"Merle. Turn it back.\"",
+            "\"I almost got it.\"",
+            "\"You ain't got shit, Merle.\"",
+            "He didn't. Had a wrench and a direction. Could've found north all damn afternoon without finding the game.",
+            "Deputy Stotts got him down. No use leaving a man up there with twenty thirsty technical advisers hollering at his ass. The bar had picture by the second quarter.",
+            "Merle looks weary in the Polaroid. He's been told a mess of times that ain't how satellites work. He hears you. He just isn't sure you're right."
+          ]
+        }
+      ]
     }
   ]
 }
