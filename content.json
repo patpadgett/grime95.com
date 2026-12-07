@@ -2910,6 +2910,41 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ivan-petrov",
+      "first": "Ivan",
+      "last": "Petrov",
+      "name": "Ivan Petrov",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0084",
+          "date": "1995-12-02",
+          "time": "1:05 PM",
+          "charge": "Disturbing the peace (mesh shirt, December)",
+          "location": "Sunset Lanes",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250613_132233205.jpg",
+          "tags": [
+            "bowling alley",
+            "fashion",
+            "shirt"
+          ],
+          "story": [
+            "Alvin Sturgis got booked at 1:45 for his shirt. Ivan Petrov got booked at 1:05 for his. Ivan's was worse. Hell of a day when Alvin ain't even winning the shirt trouble.",
+            "Ivan was twenty-six, thin mustache, wearing green open mesh with darker green trim at the neck. December league day at Sunset Lanes, and nothing underneath. That damn shirt had less coverage than a county ambulance on deer season opening day.",
+            "He wasn't bowling. Just sitting at the snack bar drinking a Pepsi, watching the men's league warm up on lanes one through eight. The boys couldn't settle with that much Ivan showing through.",
+            "Stotts said, \"Ivan, put a shirt on.\"",
+            "\"This is a shirt.\"",
+            "\"Honey, that's a net.\"",
+            "\"It's Italian.\"",
+            "Bullshit, but hopeful bullshit. It came from the place in Osage Beach that sold Randy Culpepper his tanning bed. Nobody's drawn that connection yet. Ivan did look pleased with it, bless his heart. Man had dressed up to watch his neighbors bowl.",
+            "Boyd Lanier sat at the snack bar studying him. At 3:20 Boyd would stuff towels under the men's room door and stand under the fire sprinkler calling it a sauna. Stotts reckons Ivan gave Boyd the notion Sunset Lanes was \"a wellness kind of place.\"",
+            "Ivan's washed out in the Polaroid, mesh showing like a shadow on a shadow. Booked him; league finished warming up. Kevin bowled a 118. Ivan says he wasn't the reason. No shit, hon. Kevin's a 118 in any shirt."
+          ]
+        }
+      ]
     }
   ]
 }
