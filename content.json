@@ -2945,6 +2945,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "colt-brannigan",
+      "first": "Colt",
+      "last": "Brannigan",
+      "name": "Colt Brannigan",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0085",
+          "date": "1995-12-02",
+          "time": "1:15 PM",
+          "charge": "Stealing (one shearling jacket, off a scarecrow)",
+          "location": "Christmas tree lot, old Sinclair station",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250105_020127932.jpg",
+          "tags": [
+            "christmas tree lot",
+            "theft",
+            "scarecrow"
+          ],
+          "story": [
+            "Roy Stubblefield's tree lot has a scarecrow by the road for no reason anybody can explain. Roy's in jail; his nephew's running things. The scarecrow wore a leather jacket with a shearling collar that Roy's late brother wore in the Air Force. Better dressed than half the customers, damn near.",
+            "Colt Brannigan, nineteen, stopped for a tree and left with the jacket.",
+            "But hear me out on the boy. He put his own coat on the scarecrow. Zipped it up. Fixed the collar. Didn't want the son of a bitch getting chilly, I reckon. Then drove away in a jacket a dead man had worn over Korea, looking like somebody'd given him a present.",
+            "Roy's nephew called it in as “a swap I didn't agree to.” Fair description. Hard to negotiate with straw, harder still with an absent nephew.",
+            "Deputy Hargrove found Colt buying a Coke at the Gas-N-Go, beige cap on, warm for the first time all winter. No argument. Just asked could he wear it in. Hell, that part'll get you.",
+            "He's still wearing it in the Polaroid against the height chart, a little smile trying not to ask too much.",
+            "Roy called from his cell that the kid could have it if he'd take care of it. Colt cried.",
+            "Roy said, “Stop that.” A man can give away his brother's jacket easier than he can stand seeing what it's worth."
+          ]
+        }
+      ]
     }
   ]
 }
