@@ -2978,6 +2978,41 @@
           ]
         }
       ]
+    },
+    {
+      "id": "denny-krol",
+      "first": "Denny",
+      "last": "Krol",
+      "name": "Denny Krol",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0086",
+          "date": "1995-12-02",
+          "time": "1:15 PM",
+          "charge": "Vandalism (courthouse, paint); defacing a public monument (with an improvement)",
+          "location": "Courthouse square",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250613_125925679.jpg",
+          "tags": [
+            "courthouse",
+            "paint",
+            "vandalism"
+          ],
+          "story": [
+            "Denny Krol had looked at the courthouse lawn's Confederate soldier for thirty years and couldn't stand that it had no eyes. Most of us would've complained over coffee. Denny paints houses. He had a brush.",
+            "Saturday morning, walking home from the Nail with a can of exterior trim, he painted that statue's eyes blue. Carefully, with a one-inch brush. By one o'clock his free Iowa Paint T-shirt was more gray and blue paint than shirt. He hadn't painted over the soldier. Just gave the poor son of a bitch something to see with.",
+            "The eyes were good. That's the part that tore everybody up. Right size, followed you around, looked \"concerned.\" Damn near appropriate, considering the view.",
+            "\"Denny, that's a monument.\"",
+            "\"It's a better one now.\"",
+            "\"You can't just—\"",
+            "\"Look at him, Lula Mae. Look at his face. He's been through it.\"",
+            "She looked. Hard not to. Denny was standing there pleased as could be, wanting her to see he'd done a decent job. Around here we do appreciate a man who minds the edges, even when the whole undertaking is illegal as hell.",
+            "She wrote it up. Didn't write what she thought. Denny's wide-eyed and startled in the Polaroid, same as his customer out on the lawn.",
+            "Monday the county voted four to three to leave it. The eyes stayed till a rain in March."
+          ]
+        }
+      ]
     }
   ]
 }
