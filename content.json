@@ -3013,6 +3013,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "darren-culp",
+      "first": "Darren",
+      "last": "Culp",
+      "name": "Darren Culp",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0087",
+          "date": "1995-12-02",
+          "time": "1:20 PM",
+          "charge": "Impersonating a county employee (time clock); punched in",
+          "location": "Courthouse basement",
+          "officer": "Sheriff Ponder",
+          "mugshot": "assets/mugshots/IMG_20250613_132237486.jpg",
+          "tags": [
+            "courthouse",
+            "time clock",
+            "impersonation"
+          ],
+          "story": [
+            "At 1:10 p.m. Saturday Darren Culp found a blank card by the courthouse basement time clock and punched in. Twenty-eight, feathered mullet, light blue work shirt. Didn't work for the county. Nobody was working but the Sheriff, Dwight, two deputies, and Toad.",
+            "Darren had been laid off from the shoe plant in Clinton in October. Came to see his cousin in the cell, went downstairs hunting a bathroom, found a clock, card, and pen. Said he had “a feeling.” Bless him, sometimes a man misses being expected somewhere.",
+            "DARREN CULP. 1:10 PM. Into the rack.",
+            "Then he went upstairs and worked. Swept. Emptied lobby trash. Straightened the Polaroids Dwight hadn't managed all damn day. Told Levi Strunk, in his chair since ten, to lift his feet. Levi did. Swept there too. Hell, that's supervision right there.",
+            "The Sheriff caught him refilling paper towels at 1:20.",
+            "“Darren, do you work here?”",
+            "“I punched in.”",
+            "“That's not...” The Sheriff stopped. Lobby hadn't been clean since Thursday. “Who told you to?”",
+            "“Nobody. Card was blank.”",
+            "Hard to argue with the clean floor while holding out for a better explanation. Most county bullshit leaves more trash behind it.",
+            "Darren's wide-eyed in the Polaroid, eyebrows up, his card in the rack behind him. Booked for impersonation. Punched out at 1:25. The county hired him in January. Custodial. Same card."
+          ]
+        }
+      ]
     }
   ]
 }
