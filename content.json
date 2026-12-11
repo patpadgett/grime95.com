@@ -3049,6 +3049,37 @@
           ]
         }
       ]
+    },
+    {
+      "id": "jolene-stackhouse",
+      "first": "Jolene",
+      "last": "Stackhouse",
+      "name": "Jolene Stackhouse",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0088",
+          "date": "1995-12-02",
+          "time": "1:30 PM",
+          "charge": "Careless driving; fleeing (on foot, slowly)",
+          "location": "Main Street, in front of the Rexall",
+          "officer": "Reserve Deputy Toad",
+          "mugshot": "assets/mugshots/IMG_20250105_020134163.jpg",
+          "tags": [
+            "traffic",
+            "main street",
+            "fleeing"
+          ],
+          "story": [
+            "Jolene Stackhouse put her Grand Am on the sidewalk outside the Rexall at 1:20 p.m. Parade debris, she says. A Shriner cone, everybody else says. Whatever it was, the damn sidewalk had a car on it.",
+            "Reserve Deputy Toad limped toward her, hand up. Jolene got out and walked away. Didn't run. Sunglasses, cap, white tank top in the cold, proceeding at the speed of a woman who ain't accepting deliveries of bullshit today.",
+            "Toad had been hit by a go-kart five hours earlier. He followed at about the same speed. Poor fella was doing his best on equipment already recalled by the parade.",
+            "Four blocks down Main Street, twenty feet apart. “Ma'am,” every half block. Jolene never turned. Past the Legion, past the Methodists, past plywood Bob Barker with no head. Hell, by then this looked like the dignified part of the parade.",
+            "She stopped at the Sonic and ordered. Toad caught up and ordered too. A pursuit that slow gives a man time to settle on a side.",
+            "Dwight took her Polaroid outside because she wouldn't come in till she'd finished her tots. Only outdoor picture that day besides the nacho cart. She never took off the sunglasses. You might get her ass in custody, but you weren't getting eye contact."
+          ]
+        }
+      ]
     }
   ]
 }
