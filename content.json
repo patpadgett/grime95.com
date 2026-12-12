@@ -3080,6 +3080,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "reggie-tolliver",
+      "first": "Reggie",
+      "last": "Tolliver",
+      "name": "Reggie Tolliver",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0089",
+          "date": "1995-12-02",
+          "time": "1:30 PM",
+          "charge": "Sleeping in a public place (Legion Annex, on duty)",
+          "location": "American Legion Hall coat room",
+          "officer": "Sheriff Ponder",
+          "mugshot": "assets/mugshots/IMG_20250613_125933861.jpg",
+          "tags": [
+            "american legion",
+            "in-house",
+            "sleeping",
+            "security"
+          ],
+          "story": [
+            "At ten the Sheriff made the Legion coat room overflow intake and asked Reggie Tolliver to watch it. Reggie was the Legion security guard, meaning he sat by the door on bingo night. He said sure. Never did make a fuss about helping.",
+            "By 1:30 there were twenty people in there, a card game in the corner, Dale Bailey writing bonds on a folding table, and Reggie asleep sitting up in the only doorway. Blue work shirt, name patch, head down, little smile. Man looked like somebody had told him his truck passed inspection.",
+            "Nobody left. Twenty arrested people and not one thought, hell, here's my chance. It was warm, there were pies, and the casino was giving good odds. Leave for what? Outside was where they'd got arrested.",
+            "The Sheriff stood there a while.",
+            "\"Reggie.\"",
+            "Nothing.",
+            "\"REGGIE.\"",
+            "\"I'm watching 'em.\"",
+            "\"Your eyes are shut, Reggie.\"",
+            "\"I'm watching 'em with my ears.\"",
+            "Well, shit, the results were hard to argue with. All twenty still accounted for. Better security than some doors we've paid good money for.",
+            "The Sheriff booked him so he'd technically be in the room he was guarding. That's a damn small change to a man's afternoon. Eyes closed in the Polaroid, head down, same smile, something big and blurry across his lap. It's a coat. Somebody covered him up."
+          ]
+        }
+      ]
     }
   ]
 }
