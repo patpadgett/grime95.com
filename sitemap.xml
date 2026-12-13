@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://grime95.com/</loc><lastmod>2026-12-12</lastmod><priority>1.0</priority></url>
+  <url><loc>https://grime95.com/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority></url>
   <url><loc>https://grime95.com/about/</loc><lastmod>2026-09-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://grime95.com/rec/95-12-0001/</loc><lastmod>2026-09-15</lastmod><priority>0.8</priority></url>
   <url><loc>https://grime95.com/rec/95-12-0002/</loc><lastmod>2026-09-16</lastmod><priority>0.8</priority></url>
@@ -91,5 +91,6 @@
   <url><loc>https://grime95.com/rec/95-12-0087/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://grime95.com/rec/95-12-0088/</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://grime95.com/rec/95-12-0089/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
-  <url><loc>https://grime95.com/rec/95-12-0267/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://grime95.com/rec/95-12-0090/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+  <url><loc>https://grime95.com/rec/95-12-0267/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 </urlset>

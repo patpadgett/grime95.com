@@ -3118,6 +3118,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "zeke-harmon",
+      "first": "Zeke",
+      "last": "Harmon",
+      "name": "Zeke Harmon",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0090",
+          "date": "1995-12-02",
+          "time": "1:35 PM",
+          "charge": "Arson (minor); lightning-related claim; struck by nothing",
+          "location": "Fairgrounds parking lot",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250613_132242611.jpg",
+          "tags": [
+            "county fair",
+            "carnival",
+            "lightning",
+            "fire"
+          ],
+          "story": [
+            "Zeke Harmon told Deputy Hargrove lightning had struck him, which was a hell of a claim to bring outdoors where the weather could hear it.",
+            "Thirty-four degrees, gray, spitting sleet. Ponder County hadn't had lightning since September. Zeke, thirty-six, shaggy mullet sticking out sideways, eyes wide, wore a black T-shirt with a jagged white-and-blue bolt across his chest. Said it happened at 1:25 in the fairgrounds parking lot. Explained the truck fire real tidy.",
+            "The truck was on fire. Small one, in the bed, right where the hibachi sat.",
+            "\"Zeke, that's a damn hibachi.\"",
+            "\"That's where it hit.\"",
+            "\"Bag of charcoal right there.\"",
+            "\"What it hit FIRST.\"",
+            "\"And the lighter fluid?\"",
+            "\"Lightning's unpredictable, Deputy. Ain't my place to tell it its business.\"",
+            "He'd been tailgating alone before the chili cook-off. Ground was wet, so he'd put the hibachi in his truck bed. Wind got up; bed liner caught. Poor old boy had found the one dry place and set the son of a bitch on fire.",
+            "The fire department, already headed to the tree lot, swung by. Waiting gave Zeke time to consider how the truth sounded. He picked lightning. You almost wanted it for him.",
+            "He's deadpan in the Polaroid, bolt on his chest, flash flaring over his shoulder. Even the camera helped his case. Hargrove wrote \"arson (minor),\" then wrote \"lightning\" and crossed it out. You can still read the damn word. Zeke says that counts."
+          ]
+        }
+      ]
     }
   ]
 }
