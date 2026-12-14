@@ -3156,6 +3156,41 @@
           ]
         }
       ]
+    },
+    {
+      "id": "skyler-dunaway",
+      "first": "Skyler",
+      "last": "Dunaway",
+      "name": "Skyler Dunaway",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0091",
+          "date": "1995-12-02",
+          "time": "1:45 PM",
+          "charge": "Possession of a forged document (Colorado ID); underage purchase, attempted",
+          "location": "Gas-N-Go",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250105_020150253.jpg",
+          "tags": [
+            "gas station",
+            "fake id",
+            "underage"
+          ],
+          "story": [
+            "Skyler Dunaway, seventeen, figured a Colorado driver's license would get him a twelve-pack at the Gas-N-Go. License said twenty-six, six-foot-two, Brandon Kowalczyk. Skyler was five-nine. That's a hell of a growth spurt to ask of a convenience store.",
+            "He'd worn a Colorado Rockies tank top to help things along. December. Missouri. Bare arms and all that confidence, God love him. Underneath was a skull tattoo he'd done himself in a friend's garage in October. Hadn't healed right. Wasn't a skull, either, unless skulls had started coming with handles.",
+            "The clerk had known him since he rode in a car seat. She gave him room to back out, which is more kindness than that damn license deserved.",
+            "\"Brandon, huh.\"",
+            "\"Yes ma'am.\"",
+            "\"How's Colorado?\"",
+            "\"Cold.\"",
+            "\"Colder than here?\"",
+            "Skyler thought on that like she was buying land there. Shit, son, pick a temperature. She called Hargrove.",
+            "In the Polaroid he's slouched in a folding chair, mouth open, head tilted, still trying to recollect what Brandon would say. The ID's in evidence with the turkey and the snowball. Dwight says the evidence freezer is \"getting to be a museum.\" Reckon admission ought to cover the electric bill."
+          ]
+        }
+      ]
     }
   ]
 }
