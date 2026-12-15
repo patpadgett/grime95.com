@@ -3191,6 +3191,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "alvin-sturgis",
+      "first": "Alvin",
+      "last": "Sturgis",
+      "name": "Alvin Sturgis",
+      "alias": "The Shirt",
+      "arrests": [
+        {
+          "booking": "95-12-0092",
+          "date": "1995-12-02",
+          "time": "1:45 PM",
+          "charge": "Disturbing the peace (visual)",
+          "location": "American Legion Hall",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250613_125939511.jpg",
+          "tags": [
+            "american legion",
+            "fashion",
+            "shirt"
+          ],
+          "story": [
+            "Alvin Sturgis's shirt has been described by four separate witnesses as \"a Southwest thing,\" \"a Cosby thing,\" \"a seizure,\" and \"honestly kinda great,\" and the charge against Alvin is the shirt.",
+            "That's it. That's the whole damn charge. Hargrove got called to the Legion bar at 1:40 because a man in the corner was \"causing a disturbance,\" and when he got there Alvin was sitting quiet as a church mouse with a Busch, in teal and purple and orange and yellow stepped stripes, aviator glasses, and a face like a man waiting on a bus that ain't coming.",
+            "\"Sir, has this man done anything?\"",
+            "\"Look at him.\"",
+            "\"I'm looking.\"",
+            "\"LOOK at him, Deputy.\"",
+            "Hargrove looked. He looked a good while. It's the kind of shirt that makes you feel like you've been drinking when you ain't, and pisses you off that you haven't. Then he asked Alvin to come down to the Annex, and Alvin asked what for, and Hargrove said, honest as the day is long, \"I don't rightly know yet, but a whole lot of people want you to,\" and Alvin, who has been asked to leave places over this shirt before, finished his beer like a gentleman and came along.",
+            "\"You know it's a hell of a shirt, Alvin.\"",
+            "\"My wife picked it out.\"",
+            "\"Y'all still married?\"",
+            "\"Twenty-two years.\"",
+            "\"Well, shit fire. Then it's a good shirt.\"",
+            "He's neutral in the Polaroid, washed out by the flash, the shirt somehow not. Dwight took two. The shirt needed two. Charges were dropped by three. The shirt is still out there, God help us all."
+          ]
+        }
+      ]
     }
   ]
 }
