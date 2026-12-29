@@ -3653,6 +3653,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ginger-holcomb",
+      "first": "Ginger",
+      "last": "Holcomb",
+      "name": "Ginger Holcomb",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0105",
+          "date": "1995-12-02",
+          "time": "2:35 PM",
+          "charge": "Vandalism (funhouse mirror); property damage (self-image)",
+          "location": "Fairgrounds funhouse",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250613_131627529.jpg",
+          "tags": [
+            "county fair",
+            "carnival",
+            "funhouse"
+          ],
+          "story": [
+            "Ginger Holcomb spent eleven minutes in front of the stretchy mirror at the funhouse, and the mirror lost. She'd gone in at 2:20 p.m., blue button-front top, strawberry hair up the way she'd worn it since 1989. This was the mirror that made you tall. Apparently it had some other shit to say.",
+            "When Ginger came out, it was on the ground.",
+            "\"It was lying,\" she told Deputy Stotts.",
+            "\"They all lie, Ginger. That's the funhouse.\"",
+            "\"This one lied SPECIFIC.\"",
+            "Wouldn't say how. Just stood there breathing through parted lips. The carny wanted four hundred dollars. Fair enough; he had a busted mirror and no earthly notion what offense it had committed. Ginger offered forty and \"the truth.\"",
+            "\"What the hell does that mean?\"",
+            "\"You know what it meant. You put it in there.\"",
+            "He did not, in fact, know, which was why he'd called Stotts. Poor fellow couldn't even apologize accurate.",
+            "Ginger looks neutral in the Polaroid, washed out, all that argument tucked away. Stotts wrote \"vandalism.\" Thought about writing something else, but there ain't a form for taking a woman's side against a damn mirror. God love Ginger, she'd stood there eleven minutes before deciding she'd heard enough.",
+            "The funhouse got a new mirror. Ginger went back Sunday, looked, and came out. Said it was fine now. Nobody's asked what changed."
+          ]
+        }
+      ]
     }
   ]
 }
