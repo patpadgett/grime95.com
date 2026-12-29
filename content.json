@@ -3618,6 +3618,41 @@
           ]
         }
       ]
+    },
+    {
+      "id": "blake-ferrier",
+      "first": "Blake",
+      "last": "Ferrier",
+      "name": "Blake Ferrier",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0104",
+          "date": "1995-12-02",
+          "time": "2:30 PM",
+          "charge": "Indecent exposure (Polar Bear Plunge, unsanctioned, alone)",
+          "location": "Ponder Lake boat ramp",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250613_130020253.jpg",
+          "tags": [
+            "lake",
+            "indecent exposure",
+            "cold"
+          ],
+          "story": [
+            "Ponder Lake was thirty-eight degrees on December 2. At 2:15 p.m. Blake Ferrier, twenty, walked in off the boat ramp naked as a jaybird, honoring a dare from somebody who hadn't bothered coming.",
+            "His friend made the dare Friday night at the Spur, went home to Camdenton, and forgot. Blake remembered. Showed up alone, took off his clothes, folded them. Folded them, y'all. A man fixin' to freeze his ass off still didn't want wrinkles.",
+            "He walked in neck-deep and stood there nine minutes. He counted.",
+            "“A dare's a dare whether they show up or not.”",
+            "Well, shit. That's either character or a warranty problem. I like the boy. You'd trust him to return a borrowed socket, though you'd worry what temperature it'd be.",
+            "A man fishing off the dock called in “a head in the lake, not moving, might be dead, might be praying.” At thirty-eight degrees, both seemed reasonable.",
+            "Deputy Stotts arrived as Blake walked out and offered a blanket. He said no thank you. Put his clothes on in order, socks first, like frostbite had a dress code.",
+            "He's shirtless in the Polaroid because he was still steaming. Neutral. Blue. Damn near the lake's paint sample.",
+            "His friend called Sunday to ask if he'd done it. Blake said yes. The friend said no way.",
+            "That's the whole friendship. One supplies the dare, the other supplies the disbelief."
+          ]
+        }
+      ]
     }
   ]
 }
