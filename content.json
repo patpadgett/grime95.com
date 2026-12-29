@@ -3511,6 +3511,41 @@
           ]
         }
       ]
+    },
+    {
+      "id": "malcolm-reyes",
+      "first": "Malcolm",
+      "last": "Reyes",
+      "name": "Malcolm Reyes",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0101",
+          "date": "1995-12-02",
+          "time": "2:20 PM",
+          "charge": "Unlawful sale of tickets (carnival, counterfeit, hand-drawn)",
+          "location": "Fairgrounds gate",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250613_131622840.jpg",
+          "tags": [
+            "county fair",
+            "carnival",
+            "counterfeit"
+          ],
+          "story": [
+            "Malcolm Reyes spent Friday night counterfeiting Ponder County Christmas Carnival tickets with a ruler and an orange marker. Nineteen years old, black polo to look official. Eighty hand-drawn tickets. Hell of a work ethic to bring to not working honestly.",
+            "They said ADMIT ONE, like the real orange strips. But Malcolm had a steady hand and got bored. Along the bottoms he added “GOOD LUCK,” “DON'T RIDE THE SCRAMBLER,” and “HEATHER WON'T LET YOU ON ANYWAY.”",
+            "Sold forty at the gate, a dollar under face. Nobody looked, including the gate girl. Folks later said his were “nicer.” Ours is a county where a fraud can get caught exceeding specifications.",
+            "A kid finally read one. “Mom, what's a Heather?”",
+            "“Malcolm,” Deputy Stotts said, “these are fake.”",
+            "“They got people in, didn't they?”",
+            "“Yes. That's what makes them fake.”",
+            "“Seems like they worked pretty damn good.”",
+            "You could hardly blame him for looking pleased. Boy had drawn eighty straight lines' worth of ambition and even included warnings about the equipment. Most crooks don't give a shit if you enjoy the ride.",
+            "He's calm in the Polaroid, head tilted, black polo, 2M chart behind him. Good work, wrong reason. The carnival kept his tickets. Uses them now, real ones. He does forty a year. “DON'T RIDE THE SCRAMBLER” is still on there."
+          ]
+        }
+      ]
     }
   ]
 }
