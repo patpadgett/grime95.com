@@ -3262,6 +3262,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sam-vickery",
+      "first": "Sam",
+      "last": "Vickery",
+      "name": "Sam Vickery",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0094",
+          "date": "1995-12-02",
+          "time": "1:50 PM",
+          "charge": "Interference (booking); attempting to organize the Polaroids by height",
+          "location": "Sheriff's Office",
+          "officer": "Dwight Pruitt (jailer)",
+          "mugshot": "assets/mugshots/IMG_20250613_132247205.jpg",
+          "tags": [
+            "in-house",
+            "polaroid",
+            "organizing"
+          ],
+          "story": [
+            "By 1:45 Saturday afternoon, about ninety Polaroids filled a Rexall bag on the booking counter. Dwight had quit sorting. Sam Vickery, forty-eight, shoulder-length hair, beard, dark jacket over black shirt, was waiting to bail out his brother when he dumped the bag and took over.",
+            "Sorted them by height. Not actual height. Hell, Sam didn't know that. By how much person occupied the picture. Louella Fenwick, seated with her head down, started the row. Marcus Tillery, filling his frame, finished it. Sam stepped back like he'd straightened a crooked gate.",
+            "“There.”",
+            "“Sam, what is that?”",
+            "“It's in order.”",
+            "“In order of WHAT?”",
+            "“Size.”",
+            "“That doesn't mean a damn thing.”",
+            "“Neither does time, Dwight. Your clock's wrong. Your kid said so.”",
+            "Hailey had. She sat on her stool under the Bulova, nodding. Hard to win an argument when your own child is testifying for the other side.",
+            "Dwight looked at ninety neighbors laid out little to big. First order anybody'd managed all day. No worse than the county's other systems, and Sam had done it because something needed doing. You have to love a man who sees that mess and still thinks he can help.",
+            "Dwight booked him for interference anyway. That's some county bullshit for you.",
+            "Sam's neutral in the Polaroid, in front of the board with horizontal rows nobody understands. His picture went into the row. Middle. He said that was about right."
+          ]
+        }
+      ]
     }
   ]
 }
