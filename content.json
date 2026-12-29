@@ -3585,6 +3585,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "zach-trombley",
+      "first": "Zach",
+      "last": "Trombley",
+      "name": "Zach Trombley",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0103",
+          "date": "1995-12-02",
+          "time": "2:30 PM",
+          "charge": "Minor in possession; operating a motorcycle without a license, a motorcycle, or a helmet",
+          "location": "Fairgrounds midway",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250105_020206375.jpg",
+          "tags": [
+            "county fair",
+            "carnival",
+            "minor in possession"
+          ],
+          "story": [
+            "Zach Trombley owns a Harley-Davidson shirt. That is the whole damn fleet. He's sixteen, wears a bandana, and doesn't own a Harley or know anybody who does.",
+            "At 2:20 p.m. he was on the carnival midway outside the funhouse, riding that fiberglass coin-op motorcycle that goes back and forth for a quarter. Drinking a Natural Light he'd found in a cooler behind the kettle-corn trailer. Revving. Getting absolutely nowhere, but getting there loud.",
+            "He'd been at it forty minutes and eleven quarters. Children were waiting. Patient little souls, too, considering their afternoon depended on a biker running out of change.",
+            "\"It's not a real motorcycle,\" Deputy Stotts said.",
+            "\"It's not a real beer either.\"",
+            "She wrote that down. Hell, if a boy hands you his whole defense in one sentence, it'd be rude to waste it.",
+            "He's half-smiling in the Polaroid, head tilted, in front of the bulletin board where Dusty Kroger's band flyers still cover the fugitives. Bless his heart, Zach ain't mean. Just hasn't figured out that owning the shirt don't entitle your ass to the highway.",
+            "The kettle-corn guy didn't want the beer back. Wanted his quarters. Zach owes him $2.75 and, Stotts wrote, \"an apology to the children, who were patient.\""
+          ]
+        }
+      ]
     }
   ]
 }
