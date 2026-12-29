@@ -3229,6 +3229,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "krista-bledsoe",
+      "first": "Krista",
+      "last": "Bledsoe",
+      "name": "Krista Bledsoe",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0093",
+          "date": "1995-12-02",
+          "time": "1:50 PM",
+          "charge": "Theft (Tilt-A-Whirl, one car, in motion)",
+          "location": "Fairgrounds midway",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250613_131605600.jpg",
+          "tags": [
+            "county fair",
+            "carnival",
+            "tilt-a-whirl"
+          ],
+          "story": [
+            "Heather Nowak was running Dale Bailey's Tilt-A-Whirl and letting only folks she liked ride. At 1:40 p.m., nineteen-year-old Krista Bledsoe wasn't one. Red glasses up in her hair, forty minutes spent in line, and Heather shook her head. This went back to Travis Oakes, currently jailed for climbing into a Walmart duct in a Santa suit. Hell of a man to lose a carnival ride over.",
+            "Krista got on anyway. While it was moving. Jumped the rail, caught the back of a passing car, hauled herself in on top of two twelve-year-olds. Those kids thought she'd hung the damn moon.",
+            "The car spun. Krista spun. She screamed the whole time, not scared, just making sure her side got heard. Heather hit stop. The car kept going. Physics didn't give a shit who Travis liked.",
+            "\"You can't just GET ON!\" Heather said when it stopped.",
+            "\"You can't just NOT LET PEOPLE!\"",
+            "Both true. Couple of good girls letting a boy in a ventilation duct run their afternoon from jail. Hate to see it. Hard not to watch.",
+            "Both got booked, Heather at 2:45, Krista now. Krista's serious in the Polaroid, snap jacket over red tee, glasses still up there. The twelve-year-olds asked if she could ride again.",
+            "Dale said sure. Dale wasn't there. Dale's never there."
+          ]
+        }
+      ]
     }
   ]
 }
