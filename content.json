@@ -3407,6 +3407,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "trey-holloway",
+      "first": "Trey",
+      "last": "Holloway",
+      "name": "Trey Holloway",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0098",
+          "date": "1995-12-02",
+          "time": "2:05 PM",
+          "charge": "Disorderly (football, Chiefs, at the wrong bar)",
+          "location": "The Rusty Spur",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250613_132252325.jpg",
+          "tags": [
+            "rusty spur",
+            "football",
+            "chiefs"
+          ],
+          "story": [
+            "Barry Meacham will stand on a chair at the Nail at 2:30 a.m. and say \"Marty Schottenheimer\" like that's the whole sermon. Trey Holloway is the other Chiefs fan. Twenty-two, bless him, and can't wait till 2:30 a.m. for a damn thing.",
+            "At 1:55 Trey was at the Spur in a Chiefs cap, zippered denim jacket, red tee. The Spur was watching Nebraska. Trey wanted to discuss the 10-2 Chiefs going ALL the way. Folks had heard that bullshit in 1993 and hadn't finished digesting it.",
+            "\"Steve Bono's a WINNER.\"",
+            "The Spur had some thoughts on Steve Bono. Trey had thoughts on their thoughts. Everybody was fixing to explain football real loud.",
+            "A man from the cattle sale said Joe Montana would've stayed if the town was worth it.",
+            "\"Joe Montana was a Chief. He'll always be a Chief.\"",
+            "The man said Joe Montana was a 49er who got lost. Well, hell. Trey climbed onto the same chair Jenna Voelker would stand on at 4:20 and Barry would stand on at 2:30 a.m. That chair ought to draw a little county pay.",
+            "Stotts pulled him down. Hard to fault a boy for loving his team; still, keep your ass off the furniture. He's relaxed in the Polaroid, lips closed under that cap. Disorderly.",
+            "The Chiefs finished 13-3. Lost the first playoff game. Indianapolis, ten to seven. Lin Elliott missed three. Trey says he doesn't want to talk about it. He wants to something awful. Nobody at the Spur will let him."
+          ]
+        }
+      ]
     }
   ]
 }
