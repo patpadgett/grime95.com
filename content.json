@@ -3474,6 +3474,43 @@
           ]
         }
       ]
+    },
+    {
+      "id": "grady-bushnell",
+      "first": "Grady",
+      "last": "Bushnell",
+      "name": "Grady Bushnell",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0100",
+          "date": "1995-12-02",
+          "time": "2:15 PM",
+          "charge": "Protest without a permit (one man, one sign, no words)",
+          "location": "Courthouse steps",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250613_130002941.jpg",
+          "tags": [
+            "courthouse",
+            "protest",
+            "sign"
+          ],
+          "story": [
+            "Grady Bushnell stood on the courthouse steps from noon to 2 p.m. holding a blank sign. White poster board, both sides. Hadn't even wasted a damn marker.",
+            "White T-shirt, Cubs cap, sign chest-high. Folks asked what he was protesting.",
+            "\"You tell me.\"",
+            "They did. He nodded. Neighborly of him, really, letting everybody bring their own grievance instead of having to listen to his.",
+            "By one o'clock he'd drawn a crowd. By one-thirty they were arguing over what the blank sign said. A woman from the Methodists knew it was about the roof. Two men from the Nail knew it was about the Spur. Denny Krol, passing by covered in paint, studied it a long time.",
+            "\"Yeah.\"",
+            "Kept walking. Best explanation we got all day.",
+            "Deputy Hargrove asked for a permit. Grady said the sign was the permit. Hargrove looked at the sign.",
+            "\"Grady, there ain't shit on this.\"",
+            "\"Exactly.\"",
+            "Hell, you almost had to admire him. Most folks need words to get that many neighbors crossways. Grady did it with office supplies he hadn't finished using.",
+            "He's stern in the Polaroid, still holding it, shot through the Annex coat-rack bars because Dwight thought that was funny. It was. Nobody's figured out what Grady was mad about. Grady says that's on them."
+          ]
+        }
+      ]
     }
   ]
 }
