@@ -3441,6 +3441,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "amos-yoder-jr",
+      "first": "Amos",
+      "last": "Yoder Jr.",
+      "name": "Amos Yoder Jr.",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0099",
+          "date": "1995-12-02",
+          "time": "2:15 PM",
+          "charge": "Assault (bread); disorderly conduct at a craft fair",
+          "location": "Legion Hall craft fair",
+          "officer": "Sheriff Ponder",
+          "mugshot": "assets/mugshots/IMG_20250105_020201011.jpg",
+          "tags": [
+            "craft fair",
+            "american legion",
+            "amish-adjacent",
+            "bread"
+          ],
+          "story": [
+            "Amos Yoder Jr. ain't Amish. His grandfather was, then left. Amos got the beard, overalls, name, and a Camaro. He came to the Legion craft fair for actual friendship bread from actual Amish ladies, not some bullshit with a quaint label.",
+            "Instead he found Eli Hostetler's empty table, sign still up, dishtowel still there, UPC sticker on the floor. Asked the ladies what happened. They looked at him. That covered it real good.",
+            "Out in the parking lot was Eli, bailed out and eating a Sara Lee. Amos hit him with it. Not hard. Pound cake won't oblige a man that way. Eli had barely got free before his own groceries turned on him, poor devil.",
+            "The ladies made a sound, first one all day. Some say it was a laugh. I reckon a fellow getting thumped with cake would test anybody's composure.",
+            "\"You don't sell fake Amish in front of real Amish,\" Amos told the Sheriff. \"That's a whole damn thing.\"",
+            "He couldn't name the thing, but by hell, he'd defended it.",
+            "In the Polaroid he's stern in bright blue and bib overalls, curly blond hair above that beard. Never been to a barn raising; would die for one. God love him, he's got more loyalty than directions. The ladies paid his bail. Cash, in an envelope. It smelled like bread."
+          ]
+        }
+      ]
     }
   ]
 }
