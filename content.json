@@ -3689,6 +3689,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "orval-haskins",
+      "first": "Orval",
+      "last": "Haskins",
+      "name": "Orval Haskins",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0106",
+          "date": "1995-12-02",
+          "time": "2:35 PM",
+          "charge": "Interference (parade cleanup); refused to leave Main Street; 'I survived Branson'",
+          "location": "Main Street",
+          "officer": "Deputy Lula Mae Stotts",
+          "mugshot": "assets/mugshots/IMG_20250613_132302675.jpg",
+          "tags": [
+            "parade",
+            "branson",
+            "cleanup"
+          ],
+          "story": [
+            "Orval Haskins wore I SURVIVED HWY 76 BRANSON MO to the parade, and by God, the man had receipts in his face. Thirty-four years old. Thanksgiving weekend with his wife's family. Four days. Shoji Tabuchi, twice. Two Shoji Tabuchis will wear on a fellow. He came back Wednesday and hadn't been right since.",
+            "He stood curbside in front of the Rexall, arms down, face doing nothing. Parade ended at nine. Everybody left but Orval. He stayed on the curb through cleanup. Through Darren Culp sweeping. Through Kimberly Nash driving the wrong way at eleven. Through the chili cook-off two blocks over.",
+            "At 2:30 Stotts came back from the fairgrounds with two people in the cruiser and found him still planted there.",
+            "\"Orval. Parade's been over five hours.\"",
+            "\"I know.\"",
+            "\"You need to go home.\"",
+            "\"I'm resting.\"",
+            "\"On a damn curb?\"",
+            "\"It ain't moving, Lula Mae. You know how much of Branson moves? All of it. Whole time. Man playing a fiddle upside down while lights go. Hell, I'm sitting where nothing's happening. I'd like to keep doing that.\"",
+            "She let him a while. Good woman. Some days a fella needs somebody to leave him the shit alone, and she understood. Finally she booked him because he'd been there five hours and cattle sale traffic needed the curb.",
+            "He's flat in the Polaroid, deadpan in that shirt, posed by the fire extinguisher. Said that was fine. Nothing in the frame was moving. That was the whole damn point."
+          ]
+        }
+      ]
     }
   ]
 }
