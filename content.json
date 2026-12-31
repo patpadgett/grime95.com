@@ -3725,6 +3725,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "heather-nowak",
+      "first": "Heather",
+      "last": "Nowak",
+      "name": "Heather Nowak",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0107",
+          "date": "1995-12-02",
+          "time": "2:45 PM",
+          "charge": "Theft (Tilt-A-Whirl tokens, 400 count)",
+          "location": "Fairgrounds midway",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250105_020212968.jpg",
+          "tags": [
+            "county fair",
+            "carnival",
+            "tilt-a-whirl",
+            "theft"
+          ],
+          "story": [
+            "Heather Nowak worked the Tilt-A-Whirl at the Christmas Carnival from noon to two. Nineteen years old, two hours of authority. Took in roughly four hundred tokens and, by the ride operator's count, gave out none. That's a damn efficient carnival if you leave out the carnival.",
+            "She did let some kids ride. Kids she liked. Be nice, you rode. Be her ex-boyfriend Travis Oakes's new girlfriend, and you stood there forty-five minutes while Heather looked over and shook her head. That poor girl just wanted a ride. Heather had hurt feelings and access to machinery.",
+            "The tokens were in her striped-sleeve jacket. She's smiling in the Polaroid because she don't consider it theft. She considers it curation. Fancy word for deciding who gets flung around till supper comes back up.",
+            "\"They can ride the Scrambler,\" she told Hargrove. \"I don't run the Scrambler.\"",
+            "\"You don't run the Tilt-A-Whirl either, Heather. Dale runs the Tilt-A-Whirl.\"",
+            "\"Dale let me.\"",
+            "Well, shit. Dale did let her. He was at the chili cook-off. Hard to supervise a midway with your head down in a bowl.",
+            "Dale is Dale Bailey, the bondsman, who also runs the Tilt-A-Whirl. Good-hearted man, even when his judgment goes clear to hell. He posted Heather's bail out of her own tokens."
+          ]
+        }
+      ]
     }
   ]
 }
