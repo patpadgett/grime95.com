@@ -3759,6 +3759,43 @@
           ]
         }
       ]
+    },
+    {
+      "id": "wyatt-ballard",
+      "first": "Wyatt",
+      "last": "Ballard",
+      "name": "Wyatt Ballard",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0108",
+          "date": "1995-12-02",
+          "time": "2:45 PM",
+          "charge": "Cattle rustling (attempted, unsuccessful, the cow again)",
+          "location": "Highway 5",
+          "officer": "Sheriff Ponder",
+          "mugshot": "assets/mugshots/IMG_20250613_130027704.jpg",
+          "tags": [
+            "livestock-adjacent",
+            "the cow",
+            "highway 5",
+            "cowboy"
+          ],
+          "story": [
+            "Wyatt Ballard was nineteen, owned a cowboy hat and no cows, and heard there was one on Highway 5. Finders keepers, he figured. A whole ranching operation, provided nobody asked a second question.",
+            "At 2:30 he drove out in a striped shirt and that hat, carrying a rope he'd bought that morning from Cliff Mabry at the feed store. Cliff sold it in the Deputy voice as a joke. Wyatt roped the cow on his third try, which is damn respectable. The cow let him. That's her whole deal.",
+            "Then he remembered he didn't have a trailer.",
+            "Well, shit. He walked her toward his mother's. Four miles down Highway 5. Cowboying turns into walking pretty sudden when you skip the equipment part.",
+            "A mile and a half in, the Sheriff pulled alongside, stayed in the car, and drove at cow speed.",
+            "“Wyatt, is that Gene Autry Pike's cow?”",
+            "“I found it.”",
+            "“It's got a brand.”",
+            "“I found the brand too.”",
+            "The Sheriff let him walk another quarter mile before booking him. “The kid was doing so good,” he said later. Hard to bust a boy who's finally found something he can lead.",
+            "Wyatt's neutral in the Polaroid, hat on, green Annex wall behind him. The cow walked back on her own. Hell, she knows that road better than anybody now."
+          ]
+        }
+      ]
     }
   ]
 }
