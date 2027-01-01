@@ -3796,6 +3796,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "loretta-sawyer",
+      "first": "Loretta",
+      "last": "Sawyer",
+      "name": "Loretta Sawyer",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0109",
+          "date": "1995-12-02",
+          "time": "2:50 PM",
+          "charge": "Tattooing without a license (fairgrounds); on a minor (her own)",
+          "location": "Fairgrounds, behind the funnel cake trailer",
+          "officer": "Deputy Hargrove",
+          "mugshot": "assets/mugshots/IMG_20250613_131632276.jpg",
+          "tags": [
+            "county fair",
+            "carnival",
+            "tattoo"
+          ],
+          "story": [
+            "Loretta Sawyer set up a card table behind the funnel-cake trailer: TATTOOS $10, sewing needle, bottle of India ink. By 2:40 she'd done four. Fourth was her fifteen-year-old son's. It said MOM. Hard to claim your mama never supported your interests when she's personally poking them into you.",
+            "“He asked,” she told Deputy Hargrove.",
+            "“He's FIFTEEN, Loretta.”",
+            "“It says MOM. What the hell's he gonna regret?”",
+            "Hargrove had a whole answer and kept it. Sometimes a man can see the argument ain't got a back door.",
+            "He inspected the other three: a heart on a cattle-sale man; a cross on a girl who said she was eighteen and wasn't; and the kettle-corn guy's small, neat, surprisingly good WHY.",
+            "By 2:40 that poor son of a bitch had already been through the beer, the quarters, and the motorcycle kid. Shortly he'd be through the kettle corn and the mortar. WHY was less a tattoo than a damn reasonable question.",
+            "“He asked for that,” Loretta said.",
+            "He had. Hargrove checked.",
+            "She's tight-smiling in the Polaroid, striped sleeveless top, one arm out, wrapped needle held white against her chest. Her own arm's marked up too. Her work. God love her, she practiced on herself.",
+            "The son's fine. It says MOM. He's twenty-two now; it still says MOM. Says it's the only thing he's never had to explain."
+          ]
+        }
+      ]
     }
   ]
 }
