@@ -3832,6 +3832,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "adele-corning",
+      "first": "Adele",
+      "last": "Corning",
+      "name": "Adele Corning",
+      "alias": null,
+      "arrests": [
+        {
+          "booking": "95-12-0110",
+          "date": "1995-12-02",
+          "time": "2:50 PM",
+          "charge": "Solicitation (Mary Kay); the third one",
+          "location": "Sheriff's Office",
+          "officer": "Dwight Pruitt (jailer)",
+          "mugshot": "assets/mugshots/IMG_20250613_132307962.jpg",
+          "tags": [
+            "in-house",
+            "mary kay",
+            "sales"
+          ],
+          "story": [
+            "Wanda Prewitt was Avon, at three, through the bars. Diane Lowry was Tupperware, at 7:40, in the Annex. Between those two came Adele Corning with Mary Kay. Before Diane, after Wanda got booked, in that half-hour when the cell had a fresh coat of Avon and nowhere to put the damn stuff.",
+            "Adele was forty-four, big dark hair, gray sweater with black dots and zigzags she called \"festive.\" Carried a pink case. Came in at 2:45 to bail out nobody. Word had spread: fifty women and men in one room, couldn't leave, most carrying fair money. Well, shit. To Adele that sounded like somebody'd already done the hard part.",
+            "Dwight stopped her at the counter before she reached the bars.",
+            "\"Adele. No.\"",
+            "\"I'm demonstrating, not selling.\"",
+            "\"Wanda demonstrated.\"",
+            "\"Wanda's AVON, Dwight. This is MARY KAY.\"",
+            "\"It's the same—\"",
+            "\"The hell it is. Wanda drives a Tempo. I'm two months from a Cadillac. Pink. You want to be the man keeps me out of a pink Cadillac?\"",
+            "He didn't. You couldn't help rooting for her, standing there seeing a pink car clear through a county jail wall. Booked her anyway. A decent man can still have a goddamn miserable assignment.",
+            "She's glancing sideways in the Polaroid, faint smile, hand near her chest like she's fixing to pass you a sample. Left three. Louella Fenwick has one. Louella says it's nice. Says Wanda's is nicer. There's your war, and it's still on."
+          ]
+        }
+      ]
     }
   ]
 }
